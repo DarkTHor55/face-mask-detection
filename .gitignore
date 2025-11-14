@@ -1,4 +1,7 @@
 *.h5
-*.hdf5
 *.zip
+*.pt
+*.pth
 *.mp4
+*.jpg
+*.csv
